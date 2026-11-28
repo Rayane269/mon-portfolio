@@ -51,7 +51,7 @@ experience:
     - role: "Technicien Support & Maintenance Réseau"
       company: "Tartib SAS"
       place: "Moroni, Comores"
-      date: "2020 – 2022"
+      date: "2022 – Sept. 2024"
       missions:
         - "Configuration de switchs et segmentation en VLAN ; sécurisation des flux inter-serveurs."
         - "Déploiement et maintenance d'applications sur serveurs Linux (Apache / Nginx) conteneurisées avec Docker."
